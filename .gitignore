@@ -1,0 +1,6 @@
+config/mail_secret.php
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db
